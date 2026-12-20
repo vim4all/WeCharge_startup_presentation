@@ -32,7 +32,7 @@ Chernihiv Polytechnic National University, Ukraine
 
 ### Presentation
 
-📄 [Pitch_WeCharge.pdf](Pitch_WeCharge.pdf)
+📄 [Pitch_WeCharge_EN.pdf](Pitch_WeCharge_EN.pdf)
 
 ## Contact / Контакти
 bohdan.pakhaliuk@stu.cn.ua
