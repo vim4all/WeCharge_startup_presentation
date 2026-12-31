@@ -2,37 +2,21 @@
 
 **WeCharge** — безсенсорна динамічна бездротова зарядка електротранспорту та мобільної техніки під час руху.
 
-Hybrid inductive + capacitive coupling in one transmitter segment: the coupling capacitor acts as a self-activating switch, so the segment turns on only when the receiver is above it — no position sensors needed. Protected by patent **LV 15706 B1**.
+Hybrid inductive + capacitive coupling in one transmitter segment: the coupling capacitor acts as a self-activating switch, so the segment turns on only when the receiver is above it — no position sensors needed. Based on patent **LV 15706 B1** (Riga Technical University; team members are co-inventors).
 
 Chernihiv Polytechnic National University, Ukraine
 
 ---
 
-## Українською
+## Презентація (українською)
 
-### Пітч-відео
+📄 [SC26-096_UA_WeCharge.pdf](SC26-096_UA_WeCharge.pdf)
 
-[![WeCharge — пітч українською](https://img.youtube.com/vi/NsLMvhMieh4/hqdefault.jpg)](https://youtu.be/NsLMvhMieh4)
+## Presentation (English)
 
-▶️ [Дивитися на YouTube](https://youtu.be/NsLMvhMieh4)
-
-### Презентація
-
-📄 [Pitch_WeCharge_UA.pdf](Pitch_WeCharge_UA.pdf)
+📄 [SC26-096_EN_WeCharge.pdf](SC26-096_EN_WeCharge.pdf)
 
 ---
-
-## English
-
-### Pitch video
-
-[![WeCharge — pitch in English](https://img.youtube.com/vi/dDCLKgBqUDA/hqdefault.jpg)](https://youtu.be/dDCLKgBqUDA)
-
-▶️ [Watch on YouTube](https://youtu.be/dDCLKgBqUDA)
-
-### Presentation
-
-📄 [Pitch_WeCharge_EN.pdf](Pitch_WeCharge_EN.pdf)
 
 ## Contact / Контакти
 bohdan.pakhaliuk@stu.cn.ua
